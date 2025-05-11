@@ -1,1 +1,3 @@
-- Sidebar is here!
+# Sidebar is here!
+
+## Sidebar content
